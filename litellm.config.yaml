@@ -1,0 +1,16 @@
+model_list:
+  - model_name: local-qwen2.5-0.5b           # self-hosted (llama.cpp on our box)
+    litellm_params:
+      model: openai/qwen2.5-0.5b
+      api_base: http://127.0.0.1:8081/v1
+      api_key: sk-local
+  - model_name: gpt-oss-20b                   # open-weight, live via Groq
+    litellm_params:
+      model: groq/openai/gpt-oss-20b
+      api_key: os.environ/GROQ_API_KEY
+  - model_name: qwen3.8-27b                   # open-weight, live via Groq
+    litellm_params:
+      model: groq/qwen/qwen3.8-27b
+      api_key: os.environ/GROQ_API_KEY
+litellm_settings:
+  drop_params: true

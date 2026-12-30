@@ -1,0 +1,4 @@
+node_modules/
+agent-output/
+*.log
+.DS_Store
